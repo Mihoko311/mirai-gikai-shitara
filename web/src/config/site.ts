@@ -9,6 +9,6 @@ export const SITE_TITLE = "みらい議会＠設楽町";
 export const HERO_IMAGE_PATH = "/images/hero-shitara.webp";
 export const HERO_IS_AI_GENERATED = true;
 export const HERO_IMAGE_ALT =
-  "乙川とあま城、桜を望む設楽町らしい風景のイラスト";
-export const LAST_UPDATED = "2026-12-23";
-export const NEXT_UPDATE = "2026-12-30";
+  "山あいの川と橋、集落を望む設楽町らしい風景のイラスト";
+export const LAST_UPDATED = "2026-12-30";
+export const NEXT_UPDATE = "2027-01-06";
